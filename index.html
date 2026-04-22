@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Academian is a platform for collaborative learning. Connect with your learning community and explore a myriad of opportunities."
+    />
+    <title>Academian - Simplify Learning Experiences with Learning Pods</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="header sticky-header">
+      <nav class="navbar container">
+        <!-- Logo -->
+        <div class="logo">
+          <div class="logo-icon">A</div>
+          <span class="logo-text">academian</span>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <ul class="nav-menu desktop-nav">
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#product" class="nav-link">Product</a></li>
+          <li><a href="#careers" class="nav-link">Careers</a></li>
+          <li><a href="#insider" class="nav-link">Insider</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+
+        <!-- Desktop CTA Button -->
+        <button class="btn btn-primary desktop-cta">Contact</button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+        </button>
+      </nav>
+
+      <!-- Mobile Navigation -->
+      <div class="mobile-nav" id="mobileNav">
+        <ul class="nav-menu mobile-menu">
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#product" class="nav-link">Product</a></li>
+          <li><a href="#careers" class="nav-link">Careers</a></li>
+          <li><a href="#insider" class="nav-link">Insider</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+        <button class="btn btn-primary mobile-cta">Contact</button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">
+              Simplify Learning Experiences<br />with Learning Pods
+            </h1>
+            <p class="hero-subtitle">
+              Explore our platform. Connect with your learning community. Curate
+              a better world, one byte of knowledge at a time.
+            </p>
+            <div class="hero-buttons">
+              <button class="btn btn-primary">Download</button>
+              <button class="btn btn-secondary">Sign Up →</button>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img
+              src="https://d2xsxph8kpxj0f.cloudfront.net/89921977/gsjUVqCW9y5AfMj4Ye8g4P/learning-community-illustration-ZMWhwihMJr6T22UudjhsAz.webp"
+              alt="Learning community illustration showing diverse people engaged in collaborative learning"
+              class="floating-image"
+            />
+          </div>
+        </div>
+        <svg
+          class="wave-divider"
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,50 Q300,0 600,50 T1200,50 L1200,120 L0,120 Z"
+            fill="white"
+          ></path>
+        </svg>
+      </section>
+
+      <!-- What are Learning Pods Section -->
+      <section class="what-pods" id="what-pods">
+        <div class="container">
+          <div class="section-content">
+            <h2 class="section-title">What are Learning Pods?</h2>
+            <p class="section-description">
+              Learning Pods started out with a goal to reimagine how we learn,
+              share expertise, connect with one another as a community and
+              explore a myriad of opportunities.
+            </p>
+            <a href="#learn-more" class="learn-more-link">Learn More →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features" id="features">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Platform Features</h2>
+            <p class="section-subtitle">
+              Everything you need to create, share, and grow your learning
+              community
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"
+                  ></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+              </div>
+              <h3 class="feature-title">Share Your Voice</h3>
+              <p class="feature-description">
+                Express your thoughts and ideas in a supportive community
+              </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="18" cy="5" r="3"></circle>
+                  <circle cx="6" cy="12" r="3"></circle>
+                  <circle cx="18" cy="19" r="3"></circle>
+                  <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                  <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+              </div>
+              <h3 class="feature-title">Connect & Collaborate</h3>
+              <p class="feature-description">
+                Build meaningful connections with learners worldwide
+              </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="1"></circle>
+                  <circle cx="19" cy="5" r="1"></circle>
+                  <circle cx="5" cy="19" r="1"></circle>
+                  <path d="M12 13v8"></path>
+                  <path d="M12 13L4 5"></path>
+                  <path d="M12 13l8-8"></path>
+                </svg>
+              </div>
+              <h3 class="feature-title">Innovative Learning</h3>
+              <p class="feature-description">
+                Discover new ways to learn and grow together
+              </p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"
+                  ></path>
+                  <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                  <polyline points="7 3 7 8 15 8"></polyline>
+                </svg>
+              </div>
+              <h3 class="feature-title">Save & Organize</h3>
+              <p class="feature-description">
+                Keep track of your favorite resources and insights
+              </p>
+            </div>
+
+            <!-- Feature 5 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="17 8 12 3 7 8"></polyline>
+                  <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+              </div>
+              <h3 class="feature-title">Share Knowledge</h3>
+              <p class="feature-description">
+                Contribute your expertise to the community
+              </p>
+            </div>
+
+            <!-- Feature 6 -->
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                  ></path>
+                  <path
+                    d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="feature-title">Stay Connected</h3>
+              <p class="feature-description">
+                Maintain relationships and networks across pods
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="cta-section">
+        <div class="cta-background"></div>
+        <div class="container cta-content">
+          <h2 class="cta-title">Ready to Transform Your Learning Journey?</h2>
+          <p class="cta-subtitle">
+            Join thousands of learners and educators building the future of
+            collaborative education. Start your journey today.
+          </p>
+          <div class="cta-buttons">
+            <button class="btn btn-white">Get Started Free</button>
+            <button class="btn btn-outline-white">Schedule Demo</button>
+          </div>
+          <p class="cta-trust">
+            No credit card required • 14-day free trial • Cancel anytime
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Brand Column -->
+          <div class="footer-column">
+            <div class="footer-logo">
+              <div class="logo-icon">A</div>
+              <span class="logo-text">academian</span>
+            </div>
+            <p class="footer-description">
+              Transforming how people learn and grow together.
+            </p>
+          </div>
+
+          <!-- Product Links -->
+          <div class="footer-column">
+            <h4 class="footer-title">Product</h4>
+            <ul class="footer-links">
+              <li><a href="#features">Features</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#security">Security</a></li>
+              <li><a href="#roadmap">Roadmap</a></li>
+            </ul>
+          </div>
+
+          <!-- Company Links -->
+          <div class="footer-column">
+            <h4 class="footer-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#careers">Careers</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Resources Links -->
+          <div class="footer-column">
+            <h4 class="footer-title">Resources</h4>
+            <ul class="footer-links">
+              <li><a href="#docs">Documentation</a></li>
+              <li><a href="#api">API</a></li>
+              <li><a href="#community">Community</a></li>
+              <li><a href="#support">Support</a></li>
+            </ul>
+          </div>
+
+          <!-- Legal Links -->
+          <div class="footer-column">
+            <h4 class="footer-title">Legal</h4>
+            <ul class="footer-links">
+              <li><a href="#privacy">Privacy</a></li>
+              <li><a href="#terms">Terms</a></li>
+              <li><a href="#cookies">Cookies</a></li>
+              <li><a href="#license">License</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <p class="copyright">
+            &copy; <span id="year"></span> Academian. All rights reserved.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Email">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"
+                ></path>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7"
+                ></path>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                ></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
